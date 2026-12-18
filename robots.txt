@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://olga-nemirovskaya.github.io/northpoint-accounting-demo/sitemap.xml
+Sitemap: https://northpoint-accounting.github.io/sitemap.xml
