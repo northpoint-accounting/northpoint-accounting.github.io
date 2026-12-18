@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://olga-nemirovskaya.github.io/northpoint-accounting-demo/sitemap.xml

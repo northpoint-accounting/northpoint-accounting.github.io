@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 44" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Northpoint</title>
+  <g transform="scale(.6875)">
+    <rect width="64" height="64" rx="13" fill="#0f766e"/>
+    <path fill="#fff" d="M32 10 47 47 32 39 17 47Z"/>
+    <path fill="#8ee2cf" d="M32 19v20l15 8Z"/>
+  </g>
+  <text x="54" y="31" fill="#162b28" font-family="system-ui, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-.8">Northpoint</text>
+</svg>
